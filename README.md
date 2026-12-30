@@ -4,7 +4,7 @@
 
 📍 Bhopal, India
 
-I'm looking for **IT/tech internships and entry-level roles** in Indore, Bhopal, Bangalore, Delhi, or remote.
+I'm open to **IT/tech internships and entry-level roles** in Indore, Bhopal, Bangalore, Delhi, or remote.
 
 ## 🛠️ Skills
 
@@ -12,9 +12,12 @@ I'm looking for **IT/tech internships and entry-level roles** in Indore, Bhopal,
 - **Core:** Data Structures & Algorithms (DSA)
 - **Tools & Frameworks:** Streamlit, LangChain, Pandas, Power BI
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
-- **[Multi-Tool AI Assistant (llm-csv-web-assistant)](https://github.com/Mr-aryan-dubey/llm-csv-web-assistant)** — A Streamlit web app with two tools: a multi-tool AI assistant that can search the web and answer questions, and a CSV data assistant for exploring and querying CSV files using natural language.
+- **[Multi-Tool AI Assistant (llm-csv-web-assistant)](https://github.com/Mr-aryan-dubey/llm-csv-web-assistant)** — Streamlit app with a multi-tool AI assistant (live web search) and a CSV data assistant for natural-language CSV analysis, built with Python, LangChain and Pandas.
+- **[c-expense-tracker](https://github.com/Mr-aryan-dubey/c-expense-tracker)** — Command-line expense tracker built in C.
+- **[c-library-manager](https://github.com/Mr-aryan-dubey/c-library-manager)** — Command-line library manager built in C.
+- **[c-dsa-lab](https://github.com/Mr-aryan-dubey/c-dsa-lab)** — Data structures and algorithms practice programs in C.
 
 ## 🔗 Connect with me
 
